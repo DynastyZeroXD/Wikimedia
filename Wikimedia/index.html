@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki - Pruebas de Software</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Wiki de Pruebas de Software</h1>
+            <p>Glosario de conceptos sobre pruebas de software</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Buscar por palabra clave...">
+                <button id="search-button">Buscar</button>
+            </div>
+            <div class="suggestions-container" id="suggestions-container">
+                <!-- Las sugerencias se cargarán aquí dinámicamente -->
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="sidebar">
+                <h2>Conceptos</h2>
+                <ul id="keywords-list">
+                    <!-- Las palabras clave se cargarán aquí dinámicamente -->
+                </ul>
+            </div>
+
+            <div class="main-content">
+                <div id="entry-display">
+                    <div class="empty-state">
+                        <h2>Bienvenido a la Wiki de Pruebas de Software</h2>
+                        <p>Busca un concepto o selecciona uno de la lista para comenzar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Wiki de Pruebas de Software &copy; 2025</p>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
